@@ -166,7 +166,7 @@ This unofficial CLI installer allows downloading and installing the latest first
 
 <!---------------------------------------------------------------------------------------------------------------->
 <details>
-<summary><h2>OpenBSD</h2></summary>
+<summary><h2>OpenBSD (Unofficial)</h2></summary>
 
 OpenBSD, and by extension these instructions, are not officially supported. YMMV.
 
