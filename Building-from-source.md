@@ -1,5 +1,3 @@
-Instructions on how to build Lime3DS from source
---------
 Firstly, clone the Lime3DS repository using the following command:
 
 `git submodule update --init --recursive`
