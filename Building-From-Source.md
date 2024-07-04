@@ -145,13 +145,13 @@ sudo make install (optional)
 ```
 ### Clang
 ```
-    mkdir build
-    cd build
-    cmake .. -DCMAKE_CXX_COMPILER=clang++ \
-        -DCMAKE_C_COMPILER=clang \
-        -DCMAKE_CXX_FLAGS="-O2 -g -stdlib=libc++"
-    cmake --build . -- -j"$(nproc)"
-    sudo make install (optional)
+mkdir build
+cd build
+cmake .. -DCMAKE_CXX_COMPILER=clang++ \
+    -DCMAKE_C_COMPILER=clang \
+    -DCMAKE_CXX_FLAGS="-O2 -g -stdlib=libc++"
+cmake --build . -- -j"$(nproc)"
+sudo make install (optional)
 ```
 If you get a weird compile error related to std::span conversions, make sure you are using clang and libc++ 15 or up. This is an issue with libc++ 14.
 
