@@ -128,7 +128,7 @@ Ensure that the following are installed:
     - Arch: pacman -S --needed clang, libc++ is in the AUR. Use pacaur or yaourt to install it.
     - Fedora: dnf install clang libcxx-devel
     - OpenSUSE: zypper in clang
-- CMake 3.20+
+- CMake 3.22+
   - Deb: apt install cmake
   - Arch: pacman -S --needed cmake
   - Fedora: dnf install cmake
