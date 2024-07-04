@@ -1,7 +1,7 @@
 Firstly, clone the Lime3DS repository using the following command:
 
 ```
-git submodule update --init --recursive
+git clone --recursive https://github.com/Lime3DS/Lime3DS
 ```
 
 After this has finished, use the following instructions depending on your operating system:
