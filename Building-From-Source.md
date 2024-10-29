@@ -193,5 +193,3 @@ Then, follow these instructions:
 - Make the executable: `make`
 
 </details>
-
-Note: Making use of `-march=native` has been observed to cause emulator crashes. It is not recommended to include this flag while compiling.
