@@ -72,7 +72,9 @@ Then, follow these instructions:
 <details>
 <summary><h2>Linux</h2></summary>
 
-Ensure that the following dependencies are installed:
+<summary><h3>Introduction</h3></summary>
+
+Ensure that the following dependencies are installed for your distro. 
 
 <summary><h3>Arch-based</h3></summary>
 
