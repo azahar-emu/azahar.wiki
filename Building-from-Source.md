@@ -94,7 +94,9 @@ sudo apt install build-essential clang clang-format cmake jackd libasound-dev li
 
 **Optional**
 
+```
 echo "esound requires build from source: https://download.gnome.org/sources/esound/"
+```
 
 <summary><h3>Fedora-based</h3></summary>
 
