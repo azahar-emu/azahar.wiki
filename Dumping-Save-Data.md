@@ -17,7 +17,7 @@
 * You will have the option to name the save folder. Name it whatever you want or use the name given to it. Press OK on the bottom screen.
 * The top screen will flash a message 'Success! Progress correctly saved to disk.' Exit out of Checkpoint.
 * Transfer all files located in /3ds/Checkpoint/saves/[Game Name]/[Folder created in Step 4] to the computer.
-* Place the files in Lime3DS’s emulated SD card’s save directory. You can open the save directory by right-clicking on a game in Lime3DS and clicking “Open Save Data Directory”.
+* Place the files in Azahar’s emulated SD card’s save directory. You can open the save directory by right-clicking on a game in Azahar and clicking “Open Save Data Directory”.
 * If the directory doesn’t exist, start the game once and the directory will be created.
 
 ## Transferring Extra Data
@@ -27,5 +27,5 @@
 * You will have the option to name the save folder. Name it whatever you want or use the name given to it. Press OK on the bottom screen.
 * The top screen will flash a message 'Success! Progress correctly saved to disk.' Exit out of Checkpoint.
 * Transfer all files located in /3ds/Checkpoint/extdata/[Game Name]/[Folder created in Step 4] to the computer.
-* Place the files in Lime3DS’s emulated SD card’s save directory. You can open the save directory by right-clicking on a game in Lime3DS and clicking “Open Extra Data Directory”.
-* and you should put the files inside the user folder. These directories may have to be created if the title the extra data was dumped from hasn’t been played in Lime3DS yet
+* Place the files in Azahar’s emulated SD card’s save directory. You can open the save directory by right-clicking on a game in Azahar and clicking “Open Extra Data Directory”.
+* and you should put the files inside the user folder. These directories may have to be created if the title the extra data was dumped from hasn’t been played in Azahar yet
