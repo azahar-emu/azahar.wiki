@@ -1,0 +1,4 @@
+- [Home](https://github.com/azahar-emu/azahar/wiki)
+- [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
+- [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
+- [Dumping Save Data](https://github.com/azahar-emu/azahar/wiki/Dumping-Save-Data)
