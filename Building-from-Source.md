@@ -1,4 +1,4 @@
-Firstly, clone the Lime3DS repository using the following command:
+Firstly, clone the Azahar repository using the following command:
 
 ```
 git clone --recursive https://github.com/azahar-emu/azahar
