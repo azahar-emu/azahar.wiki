@@ -1,5 +1,5 @@
-# Welcome to the Lime3DS wiki!
-This wiki contains information relevant to using Lime3DS.
+# Welcome to the Azahar wiki!
+This wiki contains information relevant to using Azahar.
 
 Please feel free to contribute changes if you spot incorrect or missing information.
 
