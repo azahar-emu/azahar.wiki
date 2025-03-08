@@ -2,4 +2,5 @@
 - [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
 - [Compatibility List](https://github.com/azahar-emu/compatibility-list)
     - [How to Contribute to the Compatibility List](https://github.com/azahar-emu/compatibility-list/blob/master/CONTRIBUTING.md)
+- [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
 - [Milestones](https://github.com/azahar-emu/azahar/milestones)
