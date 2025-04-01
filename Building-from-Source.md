@@ -28,7 +28,6 @@ Then, follow these instructions:
   - Please run `git submodule update --init --recursive` to get the submodules
 - Click Generate to create the project files
 - Open the solution file in Visual Studio 2022, which is located in the build folder
-- Depending on which frontend (SDL2 or Qt) you want to build or run, select "azahar" or "azahar-qt" in the Solution Explorer, right click and "Set as Startup Project"
 - Select the appropriate build type, Debug for debug purposes or Release for performance (if in doubt, choose the latter)
 - Press F5 or select Build → Rebuild Solution in the menu
 </details>
