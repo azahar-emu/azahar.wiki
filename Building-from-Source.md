@@ -117,7 +117,7 @@ sudo dnf install esound-devel
 
 ```
 sudo zypper in clang cmake gcc-c++ libX11-devel libXext-devel libSDL2-devel libjack-devel openssl-devel \
-  pipewire-devel portaudio-devel qt6-base qt6-multimedia xorg-x11-util-devel
+  pipewire-devel portaudio-devel qt6-base-devel qt6-base-private-devel qt6-multimedia-devel xorg-x11-util-devel
 ```
   
 **Optional**
