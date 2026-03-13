@@ -4,4 +4,5 @@
     - [How to Contribute to the Compatibility List](https://github.com/azahar-emu/compatibility-list/blob/master/CONTRIBUTING.md)
 - [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
 - [Dumping System Files](https://github.com/azahar-emu/azahar/wiki/Dumping-System-Files)
+- [Installing FFmpeg](https://github.com/azahar-emu/azahar/wiki/Installing-FFmpeg)
 - [Milestones](https://github.com/azahar-emu/azahar/milestones)
