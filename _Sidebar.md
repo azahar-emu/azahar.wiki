@@ -1,9 +1,13 @@
 - [Home](https://github.com/azahar-emu/azahar/wiki)
-- [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
 - [Compatibility List](https://github.com/azahar-emu/compatibility-list)
     - [How to Contribute to the Compatibility List](https://github.com/azahar-emu/compatibility-list/blob/master/CONTRIBUTING.md)
-- [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
-- [Dumping System Files](https://github.com/azahar-emu/azahar/wiki/Dumping-System-Files)
-- [Installing FFmpeg](https://github.com/azahar-emu/azahar/wiki/Installing-FFmpeg)
-- [Android User Data and Storage](https://github.com/azahar-emu/azahar/wiki/Android-User-Data-and-Storage)
 - [Milestones](https://github.com/azahar-emu/azahar/milestones)
+- Android
+    - [Android User Data and Storage](https://github.com/azahar-emu/azahar/wiki/Android-User-Data-and-Storage)
+    - [Which Android Build Should I Pick?](https://github.com/azahar-emu/azahar/wiki/Which-Android-Build-Should-I-Pick%3F)
+- Compiling
+    - [Installing FFmpeg](https://github.com/azahar-emu/azahar/wiki/Installing-FFmpeg)
+    - [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
+- Dumping
+    - [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
+    - [Dumping System Files](https://github.com/azahar-emu/azahar/wiki/Dumping-System-Files)
