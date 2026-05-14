@@ -7,3 +7,5 @@ The vanilla version uses a new method of filesystem access which is significantl
 The googleplay version is compliant with Google Play Store regulations, and uses the old SAF-based method. This build will not see the performance improvements present in the vanilla build. 
 
 Unless you have a particular reason to use the googleplay build or you are downloading the app from the Google Play Store, **the vanilla version is recommended.**
+
+The vanilla build can be downloaded at any time from the "Releases" page, https://github.com/azahar-emu/azahar/releases.
