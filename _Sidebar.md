@@ -5,9 +5,8 @@
 - Android
     - [Android User Data and Storage](https://github.com/azahar-emu/azahar/wiki/Android-User-Data-and-Storage)
     - [Which Android Build Should I Pick?](https://github.com/azahar-emu/azahar/wiki/Which-Android-Build-Should-I-Pick%3F)
-- Compiling
-    - [Installing FFmpeg](https://github.com/azahar-emu/azahar/wiki/Installing-FFmpeg)
-    - [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
 - Dumping
     - [Dumping Games](https://github.com/azahar-emu/azahar/wiki/Dumping-Games)
     - [Dumping System Files](https://github.com/azahar-emu/azahar/wiki/Dumping-System-Files)
+- [Installing FFmpeg](https://github.com/azahar-emu/azahar/wiki/Installing-FFmpeg)
+- [Building from Source](https://github.com/azahar-emu/azahar/wiki/Building-from-Source)
