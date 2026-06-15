@@ -102,7 +102,7 @@ echo "esound requires build from source: https://download.gnome.org/sources/esou
 ```
 sudo dnf install clang cmake gcc-c++ jack-audio-connection-kit-devel libX11-devel libXext-devel \
   openssl-devel pipewire-devel portaudio-devel qt6-qtbase-devel qt6-qtbase-private-devel \
-  qt6-qtmultimedia-devel SDL2-devel xorg-x11-server-devel
+  qt6-qtmultimedia-devel qt6-qttools-devel SDL2-devel xorg-x11-server-devel
 ```
 
 **Optional**
