@@ -60,7 +60,7 @@ Ensure that the following are installed:
 - Qt (`brew install qt`)
 
 Then, follow these instructions:
-- Make the build directory: mkdir build && cd build
+- Make the build directory: `mkdir build && cd build`
 - Make CMake files for your machine's architecture:
   - ARM: `cmake .. -DCMAKE_OSX_ARCHITECTURES="arm64"`
   - x86: `cmake .. -DCMAKE_OSX_ARCHITECTURES="x86_64"`
