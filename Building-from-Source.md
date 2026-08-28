@@ -57,6 +57,7 @@ Then, follow these instructions:
 Ensure that the following are installed:
 - CMake (`brew install cmake`)
 - A recent version of Xcode and the Xcode command line tools
+- Qt (`brew install qt`)
 
 Then, follow these instructions:
 - Make the build directory: mkdir build && cd build
